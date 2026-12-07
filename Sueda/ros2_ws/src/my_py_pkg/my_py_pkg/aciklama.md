@@ -1,0 +1,1 @@
+        ROS2 hakkında hiçbir bilgim yoktu ama öğrenmek istiyordum.You Tube'da Taha Eren Karakış'ın videolarını izleyerek kendim de yapmaya çalıştım.Giriş çalışması oldu benim için başka kaynaklardan devam edeceğim.
